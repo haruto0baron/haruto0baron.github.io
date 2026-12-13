@@ -1,0 +1,36 @@
+
+body {
+  background: #dce8f5;
+  color: #222;
+  font-family: "ＭＳ Ｐゴシック", sans-serif;
+  font-size: 14px;
+  margin: 20px;
+}
+.container {
+  max-width: 850px;
+  margin: auto;
+  padding: 18px;
+  background: white;
+  border: 2px solid #7896b5;
+}
+h1 {
+  color: #183b67;
+  border-bottom: 3px double #527ba5;
+  padding-bottom: 10px;
+}
+h2 {
+  color: #183b67;
+  background: #e8f1fa;
+  border-left: 5px solid #527ba5;
+  padding: 7px;
+  font-size: 16px;
+}
+a { color: #003399; }
+.date { color: #777; font-size: 12px; }
+footer {
+  text-align: center;
+  border-top: 1px solid #aaa;
+  margin-top: 25px;
+  padding-top: 12px;
+  font-size: 12px;
+}
